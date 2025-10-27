@@ -8,7 +8,7 @@ La aplicación funcionará como una plataforma multiplataforma disponible para A
 
 # 2.2 Funciones del producto
 
- - Las principales funciones que ofrece el sistema son:
+ - Las principales funciones del sistema son:
 
    - Registro, edición y eliminación de gastos con detalles como monto, categoría, fecha y notas.
 
