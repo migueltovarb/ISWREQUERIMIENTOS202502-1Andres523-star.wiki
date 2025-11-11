@@ -1,6 +1,6 @@
 # Especificación de Requisitos de Software 
 
-### Para: Miguel Tovar Bastidas 
+## Para: Miguel Tovar Bastidas 
 
 ### Preparado por: Andrés Felipe Bolaños Cabrera
 
