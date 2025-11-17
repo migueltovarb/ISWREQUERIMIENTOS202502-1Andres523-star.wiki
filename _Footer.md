@@ -6,5 +6,6 @@
 
 ### Organización: Universidad Cooperativa de Colombia, Campus Pasto
 
-### Fecha de creación:
+### Fecha de creación: 6/octubre/2025
+### fecha de entrega: 18/Nobiembre/2025
 
