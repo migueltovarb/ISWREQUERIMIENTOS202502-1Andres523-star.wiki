@@ -1,4 +1,4 @@
-# 🏠 Home - Proyecto Aplicación de Control de Gastos Personales
+# Home - Proyecto Aplicación de Control de Gastos Personales
 
 ## Descripción General del Proyecto
 
