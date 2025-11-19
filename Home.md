@@ -99,7 +99,7 @@ Se invita a revisar la documentación completa disponible en este repositorio, d
 
 ---
 
-** Información del Proyecto**  
+## Información del Proyecto  
 **Preparado para:** Miguel Tovar Bastidas  
 **Institución:** Universidad Cooperativa de Colombia, Campus Pasto  
 **Fecha de creación:** 6 de octubre de 2025  
