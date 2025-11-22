@@ -63,7 +63,6 @@ Esta Wiki contiene la documentación completa del proyecto organizada en las sig
 3. **Requisitos de Interfaces** - Especificaciones técnicas de interfaces
 4. **Características del Sistema** - Funcionalidades detalladas
 5. **Requisitos No Funcionales** - Calidad, seguridad y rendimiento
-6. **Otros Requisitos** - Base de datos, legal y documentación
 
 ### Artefactos de Diseño
 - Diagramas de casos de uso y secuencia
@@ -103,7 +102,7 @@ Se invita a revisar la documentación completa disponible en este repositorio, d
 **Preparado para:** Miguel Tovar Bastidas  
 **Institución:** Universidad Cooperativa de Colombia, Campus Pasto  
 **Fecha de creación:** 6 de octubre de 2025  
-**Fecha de entrega:** 18 de noviembre de 2025  
+**Fecha de entrega:** 22 de noviembre de 2025  
 
 ---
 
